@@ -1,1 +1,2 @@
 ![creating a repo](https://github.com/Yamini-Saraswathi/Demo/blob/master/Documentation/git.png)
+![Cloning to Local Machine](https://github.com/Yamini-Saraswathi/Demo/blob/master/Documentation/git2.png)
