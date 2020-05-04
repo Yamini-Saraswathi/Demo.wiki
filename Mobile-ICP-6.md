@@ -1,0 +1,2 @@
+![](https://github.com/Yamini-Saraswathi/Demo/blob/master/M%20ICP%206/MICP%206%20Screenshots/micp%206.png)
+![](https://github.com/Yamini-Saraswathi/Demo/blob/master/M%20ICP%206/MICP%206%20Screenshots/micp%206%202.png)
